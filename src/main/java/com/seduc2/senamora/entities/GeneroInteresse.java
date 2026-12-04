@@ -6,6 +6,6 @@ public enum GeneroInteresse {
     MULHERES,
     NAO_BINARIOS,
     TODOS,
-    OUTRO
+    OUTROS
 
 }

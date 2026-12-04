@@ -8,6 +8,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("api/interacoes")
+@CrossOrigin(origins = "*")
 public class InteracaoController {
 
     private final InteracaoService service;

@@ -8,6 +8,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("api/bloqueios")
+@CrossOrigin(origins = "*")
 public class BloqueioController {
 
     private final BloqueioService service;

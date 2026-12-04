@@ -49,6 +49,19 @@ public class UsuarioService {
         usuario.setMostrarPerfil(dadosAtualizados.isMostrarPerfil());
         usuario.setFocoCampusSenai(dadosAtualizados.isFocoCampusSenai());
         usuario.setModoIncognito(dadosAtualizados.isModoIncognito());
+        usuario.setRaMatricula(dadosAtualizados.getRaMatricula());
+        usuario.setValidadeVinculo(dadosAtualizados.getValidadeVinculo());
+        usuario.setNotifNovosMatches(dadosAtualizados.isNotifNovosMatches());
+        usuario.setNotifNovasMensagens(dadosAtualizados.isNotifNovasMensagens());
+        usuario.setNotifCurtidasRecebidas(dadosAtualizados.isNotifCurtidasRecebidas());
+        usuario.setNotifSuperLikes(dadosAtualizados.isNotifSuperLikes());
+        usuario.setNotifEventosCampus(dadosAtualizados.isNotifEventosCampus());
+        usuario.setNotifNovidadesGold(dadosAtualizados.isNotifNovidadesGold());
+        usuario.setNotifPushCelular(dadosAtualizados.isNotifPushCelular());
+        usuario.setNotifResumoEmail(dadosAtualizados.isNotifResumoEmail());
+        usuario.setMostrarGenero(dadosAtualizados.isMostrarGenero());
+        usuario.setMostrarOrientacao(dadosAtualizados.isMostrarOrientacao());
+        usuario.setMostrarPronomes(dadosAtualizados.isMostrarPronomes());
         return repository.save(usuario);
     }
 }
